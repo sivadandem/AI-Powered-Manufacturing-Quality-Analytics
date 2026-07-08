@@ -1,0 +1,19 @@
+# Large datasets
+data/cleaned_vehicle_complaints.csv
+data/cleaned_nhtsa_complaints.csv
+database/manufacturing_quality.db
+NHTSA_DATASET/complaints.csv
+NHTSA_DATASET/investigations.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
